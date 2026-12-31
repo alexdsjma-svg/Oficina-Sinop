@@ -1,10 +1,10 @@
 {
   "id": "./?app=ajc-oficina-v18-8",
-  "name": "AJC Oficina V18.7.3 — Compartilhada",
+  "name": "AJC Oficina V18.7.4 RC",
   "short_name": "AJC Oficina",
-  "description": "AJC Oficina V18.7.3 com recepção, cronômetros e sincronização em tempo real entre computador, celular e tablet.",
+  "description": "AJC Oficina — sincronização compartilhada e agenda",
   "lang": "pt-BR",
-  "start_url": "./v18.7.3.html?v=shared-realtime-20261031",
+  "start_url": "./v18.7.4.html?v=rc-20261231",
   "scope": "./",
   "display": "standalone",
   "display_override": [
